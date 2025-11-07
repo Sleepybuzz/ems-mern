@@ -1,0 +1,17 @@
+/* Simple responsive styles */
+:root{ --max-width:900px; font-family: Arial, sans-serif; }
+.container{ max-width:var(--max-width); margin:20px auto; padding:10px; }
+header{ text-align:center; margin-bottom:10px; }
+h1{ margin:0; font-size:1.6rem; }
+.card{ background:#fff; border:1px solid #ddd; border-radius:8px; padding:12px; margin-bottom:12px; box-shadow:0 1px 3px rgba(0,0,0,0.04); }
+form label{ display:block; margin-bottom:8px; }
+form input{ width:100%; padding:8px; margin-top:4px; box-sizing:border-box; }
+.form-actions{ margin-top:10px; display:flex; gap:8px; }
+button{ padding:8px 10px; border-radius:6px; border:none; cursor:pointer; }
+.errors{ background:#ffe6e6; border:1px solid #ffcccc; padding:8px; margin-bottom:8px; border-radius:6px; }
+.emp-table{ width:100%; border-collapse:collapse; }
+.emp-table th, .emp-table td{ padding:8px; border-bottom:1px solid #eee; text-align:left; }
+@media(min-width:700px){
+  main{ display:grid; grid-template-columns: 1fr 1.4fr; gap:12px; align-items:start; }
+}
+footer{ text-align:center; color:#666; margin-top:12px; font-size:0.9rem; }
